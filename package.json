@@ -1,0 +1,23 @@
+{
+  "name": "autofill",
+  "version": "1.0.0",
+  "description": "",
+  "main": "autofill.js",
+  "scripts": {
+    "build": "esbuild src/popup.ts src/index.ts src/autofill.ts --bundle --outdir=dist",
+    "watch": "esbuild src/popup.ts src/index.ts src/autofill.ts --bundle --outdir=dist --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/firefox-webext-browser": "^143.0.0",
+    "@types/jquery": "^4.0.1",
+    "esbuild": "^0.28.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "jquery": "^4.0.0"
+  }
+}

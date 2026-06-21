@@ -1,0 +1,91 @@
+<html>
+  <head>
+    <title>Configure</title>
+    <link rel="stylesheet" href="/style/style.css">
+  </head>
+  <body>
+    <h1>Job Application Autofiller</h1>
+    <hr />
+    <h2 id="loading">Loading...</h2>
+    <div id="form" hidden>
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <div>
+          <label for="first-name">First name:</label>
+          <input id="first-name" type="text" />
+        </div>
+        <div>
+          <label for="last-name">Last name:</label>
+          <input id="last-name" type="text" />
+        </div>
+        <div>
+          <label for="email">Email Address:</label>
+          <input id="email" type="email" />
+        </div>
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input id="phone" type="tel" />
+        </div>
+        <div>
+          <label for="address">Address:</label>
+          <input id="address" type="text" />
+        </div>
+        <div>
+          <label for="city">City:</label>
+          <input id="city" type="text" />
+        </div>
+        <div>
+          <label for="state">State:</label>
+          <input id="state" type="text" />
+        </div>
+        <div>
+          <label for="county">County:</label>
+          <input id="county" type="text" />
+        </div>
+        <div>
+          <label for="zipcode">Zip Code:</label>
+          <input id="zipcode" type="text" />
+        </div>
+        <div>
+          <label for="linkedin">LinkedIn:</label>
+          <input id="linkedin" type="url" />
+        </div>
+        <div>
+          <label for="github">GitHub:</label>
+          <input id="github" type="url" />
+        </div>
+        <div>
+          <label for="website">Website:</label>
+          <input id="website" type="url" />
+        </div>
+        <div>
+          <label for="school">School:</label>
+          <input id="school" type="text" />
+        </div>
+        <div>
+          <label for="degree">Degree:</label>
+          <input id="degree" type="text" />
+        </div>
+        <div>
+          <label for="major">Major:</label>
+          <input id="major" type="text" />
+        </div>
+        <div>
+          <label for="graduation-month">Graduation Month:</label>
+          <input id="graduation-month" type="text" />
+        </div>
+        <div>
+          <label for="graduation-year">Graduation Year:</label>
+          <input id="graduation-year" type="number" />
+        </div>
+        <div>
+          <label for="resume">Resume:</label>
+          <input id="resume" type="file" />
+          <span id="resume-size"></span>
+        </div>
+      </div>
+      <hr />
+      <button id="save" type="button">Save</button>
+    </div>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
